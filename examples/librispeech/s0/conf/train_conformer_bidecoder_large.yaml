@@ -30,9 +30,9 @@ decoder_conf:
     self_attention_dropout_rate: 0.1
     src_attention_dropout_rate: 0.1
 
-tokenizer: bpe
+tokenizer: char
 tokenizer_conf:
-  symbol_table_path: 'data/lang_char/train_960_unigram5000_units.txt'
+  symbol_table_path: 'data/lang_char/train_units.txt'
   split_with_space: false
   bpe_path: 'data/lang_char/train_960_unigram5000.model'
   non_lang_syms_path: null
