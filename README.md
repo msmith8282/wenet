@@ -89,9 +89,9 @@ pip install -e .[torch-npu]
 | Requirement  |      Minimum     | Recommend   |
 | ------------ | ---------------- | ----------- |
 | CANN         | 8.0.RC2.alpha003 | latest      |
-| torch        | 2.1.0            | 2.2.0       |
-| torch-npu    | 2.1.0            | 2.2.0       |
-| torchaudio   | 2.1.0            | 2.2.0       |
+| torch        | 2.0.0            | 2.2.0       |
+| torch-npu    | 2.0.0            | 2.2.0       |
+| torchaudio   | 2.0.0            | 2.2.0       |
 | deepspeed    | 0.13.2           | latest      |
 
 </details>
