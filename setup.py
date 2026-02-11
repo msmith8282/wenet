@@ -14,6 +14,7 @@ requirements = [
     "jieba",
     "sentencepiece",
     "langid",
+    "mamba-ssm"
 ]
 
 extra_require = {
