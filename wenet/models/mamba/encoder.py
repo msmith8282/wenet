@@ -30,7 +30,7 @@ from wenet.utils.class_utils import (WENET_ACTIVATION_CLASSES,
 
 
 class Mamba(ConformerEncoder):
-    """E-Branchformer encoder module."""
+    """Mamba encoder module."""
 
     def __init__(
         self,
